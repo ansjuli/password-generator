@@ -1,0 +1,36 @@
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+input {
+    padding: 5px;
+    width: 150px;
+}
+
+button {
+    padding: 5px 10px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+#password {
+    font-size: 20px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+#password-container {
+    margin-top: 20px;
+}
+
+#copy {
+    margin-left: 10px;
+}
+
+canvas {
+    display: block;
+    margin: 20px auto;
+}
